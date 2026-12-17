@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bhumika G | Electronics and Web Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Bhumika G, an electronics and communication engineer who also builds for the web. Visitors can read about her embedded systems projects, web development internship, skills and certifications, and find her contact links. Styled like a circuit board with a signal trace in the header. Similar to a developer or engineer résumé site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1EC;--ink:#10261E;--muted:#4C6258;--green:#1F5A43;--gold:#B8901A;--line:#C9D3CB;--panel:#E1E8E2;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0E1A15;--ink:#E6EEE8;--muted:#9DB3A7;--green:#6FCB9F;--gold:#E0BC4A;--line:#27413A;--panel:#16271F;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0E1A15;--ink:#E6EEE8;--muted:#9DB3A7;--green:#6FCB9F;--gold:#E0BC4A;--line:#27413A;--panel:#16271F;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap;padding:1.5rem 0;font-weight:500}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:6px}
+.hero{padding:3rem 0 2rem}
+h1{font:700 clamp(3rem,10vw,6.5rem)/.95 var(--display);letter-spacing:-.03em;margin:0 0 1.25rem}
+.lede{font-size:clamp(1.15rem,2.4vw,1.45rem);max-width:36rem;margin:0 0 1.5rem;color:var(--ink)}
+.trace{display:block;width:100%;height:auto;margin:1rem 0 0}
+.trace path{fill:none;stroke:var(--green);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1800;stroke-dashoffset:1800;animation:draw 2.8s ease-out .2s forwards}
+.trace circle{fill:var(--gold)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.trace path{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+.links{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.25rem;border:2px solid var(--green);border-radius:4px;text-decoration:none;font-weight:500;color:var(--ink)}
+.btn.fill{background:var(--green);color:var(--bg)}
+.btn:hover{border-color:var(--gold)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.8rem,4vw,2.4rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 2rem}
+h3{font:700 1.35rem/1.2 var(--display);margin:0 0 .35rem}
+.meta{color:var(--muted);margin:0 0 1rem;font-size:.98rem}
+ul{margin:0;padding-left:1.2rem}
+li{margin:.35rem 0}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1.5rem 3rem;padding:1.75rem 0;border-top:1px dashed var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 0;padding:0;list-style:none}
+.tags li{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:.15rem .6rem;font-size:.9rem}
+.job{max-width:44rem}
+dl{display:grid;grid-template-columns:minmax(0,12rem) minmax(0,1fr);gap:.9rem 2rem;margin:0}
+dt{font-weight:500;color:var(--green)}
+dd{margin:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem}
+footer{padding:3rem 0 4rem;border-top:1px solid var(--line);color:var(--muted)}
+.big{font:700 clamp(1.5rem,5vw,2.6rem)/1.1 var(--display);word-break:break-word}
+@media (max-width:700px){.proj,.two{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:minmax(0,1fr);gap:.1rem}dd{margin-bottom:.8rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections">
+  <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#more">Certifications</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="hero">
+  <h1>Bhumika G</h1>
+  <p class="lede">I’m an electronics and communication engineer who builds embedded devices and the web pages that go with them.</p>
+  <div class="links">
+    <a class="btn fill" href="#projects">See my projects</a>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+  <svg class="trace" viewBox="0 0 960 120" role="img" aria-label="A signal trace that rises into a square wave and ends in a pad">
+    <path d="M0 80 H120 C150 80 150 30 180 30 C210 30 210 80 240 80 H300 V30 H380 V80 H440 V30 H520 V80 H580 C610 80 610 100 640 100 C670 100 670 40 700 40 C730 40 730 80 760 80 H920"/>
+    <circle cx="930" cy="80" r="9"/>
+  </svg>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="proj">
+    <div>
+      <h3>Smart Edu-Box</h3>
+      <p class="meta">Apr 2025 to Feb 2026</p>
+      <ul class="tags"><li>Raspberry Pi</li><li>Arduino</li><li>Embedded</li></ul>
+    </div>
+    <div>
+      <p>An offline digital learning device for rural schools, where internet access can’t be counted on.</p>
+      <ul>
+        <li>Delivers curriculum-based multimedia content with local language support.</li>
+        <li>Tuned for low power use, so it runs from TVs and monitors a school already has.</li>
+        <li>Includes a simple interface designed for teachers to use in class.</li>
+      </ul>
+    </div>
+  </article>
+  <article class="proj">
+    <div>
+      <h3>ADAS Using Telematics</h3>
+      <p class="meta">May 2024 to Aug 2024</p>
+      <ul class="tags"><li>Raspberry Pi 4</li><li>Deep learning</li><li>Sensors</li></ul>
+    </div>
+    <div>
+      <p>A driver assistance prototype that watches the road and warns of obstacles.</p>
+      <ul>
+        <li>Deep learning lane detection for real-time road tracking.</li>
+        <li>Model trained on more than 3,000 images to improve accuracy.</li>
+        <li>Ultrasonic sensors added for obstacle detection and collision avoidance.</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <h3>Web Development Intern</h3>
+    <p class="meta">PAT Technologies Pvt. Ltd. (remote), Jan 2026 to Jun 2026</p>
+    <ul>
+      <li>Built responsive web pages with HTML, CSS and JavaScript.</li>
+      <li>Created interactive UI components and improved site usability.</li>
+      <li>Debugged front-end issues and optimized performance.</li>
+      <li>Worked with mentors on project-based development tasks.</li>
+    </ul>
+  </div>
+  <div class="job" style="margin-top:2.5rem">
+    <h3>BE in Electronics and Communication Engineering</h3>
+    <p class="meta">Visvesvaraya Technological University, Ballari, 2022 to 2026, CGPA 7.45</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <dt>Programming</dt><dd>Python, C, Java, data structures, OOP</dd>
+    <dt>Web</dt><dd>HTML, CSS, JavaScript</dd>
+    <dt>Data</dt><dd>Excel, Tableau, data analysis</dd>
+    <dt>Databases</dt><dd>SQL, MongoDB</dd>
+    <dt>Tools</dt><dd>Git, MATLAB, Cadence Virtuoso, Keil</dd>
+    <dt>Systems</dt><dd>Windows, Linux</dd>
+    <dt>Core electronics</dt><dd>DSP, analog circuit design, microcontrollers, embedded systems</dd>
+  </dl>
+</section>
+
+<section id="more">
+  <div class="two">
+    <div>
+      <h2>Certifications</h2>
+      <ul>
+        <li>Python, Simplilearn (2025)</li>
+        <li>Introduction to Cybersecurity, Simplilearn (2025)</li>
+        <li>MATLAB Onramp, MathWorks (2024)</li>
+        <li>Deloitte data analytics job simulation, Forage (2025)</li>
+        <li>Deloitte Australia cyber job simulation, Forage (2025)</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Beyond the code</h2>
+      <ul>
+        <li>Coordinated and managed multiple events for the college fest.</li>
+        <li>First place in inter-school badminton and volleyball tournaments.</li>
+        <li>Team player and leader who stays steady under pressure.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Let’s talk</h2>
+  <p class="lede">I’m open to embedded, electronics and web development roles.</p>
+  <p class="big"><a href="mailto:bhumig.ece.rymec@gmail.com">bhumig.ece.rymec@gmail.com</a></p>
+  <div class="links" style="margin-top:1.25rem">
+    <a class="btn" href="https://www.linkedin.com/in/bhumika" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/bhumika" rel="noopener">GitHub</a>
+  </div>
+</section>
+</div>
+<footer><div class="wrap">Bhumika G, Ballari, Karnataka</div></footer>
+</body>
+</html>
